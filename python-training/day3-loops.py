@@ -1,30 +1,30 @@
-# # 1. Reading 'for...else' as 'for...if_no_break'
-# nums = [2, 4, 6, 8]
-# for n in nums:
-#     if n % 2 != 0:
-#         print("Found odd:", n)
-#         break
-# else:
-#     print("All even — loop finished without hitting break!")
+# 1. Reading 'for...else' as 'for...if_no_break'
+nums = [2, 4, 6, 8]
+for n in nums:
+    if n % 2 != 0:
+        print("Found odd:", n)
+        break
+else:
+    print("All even — loop finished without hitting break!")
 
     
-# # 2. Never mutate a list while looping over it!
-# items = [2, 2, 3, 4]
-# for x in items:
-#     if x % 2 == 0:
-#         items.remove(x)
-# print(items)
+# 2. Never mutate a list while looping over it!
+items = [2, 2, 3, 4]
+for x in items:
+    if x % 2 == 0:
+        items.remove(x)
+print(items)
 
 
 
 
-# balance = 5000
-# withdraw = 6000
+balance = 5000
+withdraw = 6000
 
-# if withdraw <= balance:
-#     print("Money ivvachu")
-# else:
-#     print("Insufficient Balance!")
+if withdraw <= balance:
+    print("Money ivvachu")
+else:
+    print("Insufficient Balance!")
 
 
 marks = 75
@@ -37,13 +37,13 @@ else:
 
 
 
-# password = "12345"
-# entered = "12345"
+password = "12345"
+entered = "12345"
 
-# if entered == password:
-#     print("Login Success")
-# else:
-#     print("Wrong Password!")
+if entered == password:
+    print("Login Success")
+else:
+    print("Wrong Password!")
 
 signal = "red"
 if signal == "red":
